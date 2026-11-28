@@ -1,0 +1,291 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Notara — Scan sheet music into MusicXML</title>
+<meta name="description" content="Notara turns photos and PDFs of printed sheet music into MusicXML, ready to open in MuseScore, Sibelius, Dorico, Pianeer or any other notation app. Everything runs on your device.">
+<!-- Light only for now; the dark counterpart was content="#0a0e18"
+     media="(prefers-color-scheme: dark)". See DARK-THEME in style.css. -->
+<meta name="theme-color" content="#eef1f5">
+<link rel="canonical" href="https://notara-app.github.io/">
+<link rel="icon" href="assets/img/favicon.png" type="image/png">
+<link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png">
+<link rel="stylesheet" href="assets/css/style.css">
+
+<meta property="og:type" content="website">
+<meta property="og:title" content="Notara — Scan sheet music into MusicXML">
+<meta property="og:description" content="Take a photo or open a PDF. Notara scans every note, and the MusicXML opens in any notation app. Everything runs on your device.">
+<meta property="og:image" content="assets/img/icon.png">
+<meta name="twitter:card" content="summary_large_image">
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "SoftwareApplication",
+  "name": "Notara",
+  "applicationCategory": "MultimediaApplication",
+  "operatingSystem": "iOS 18.0 or later",
+  "description": "Notara turns photos and PDFs of printed sheet music into MusicXML, ready to open in MuseScore, Sibelius, Dorico, Pianeer or any other notation app.",
+  "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" }
+}
+</script>
+</head>
+<body>
+
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="nav">
+  <div class="wrap nav-inner">
+    <a class="nav-brand" href="./">
+      <img src="assets/img/icon.png" alt="" width="28" height="28">
+      <span class="wordmark">Notara</span>
+    </a>
+    <nav class="nav-links" aria-label="Primary">
+      <a href="#features">Features</a>
+      <a href="#screenshots">Screenshots</a>
+      <a href="#pricing">Price</a>
+      <a href="support.html">Support</a>
+    </nav>
+    <div class="nav-cta">
+      <!-- APPSTORE_URL: replace the href, and the label with "App Store". -->
+      <a class="btn btn-primary btn-sm" href="#pricing" title="Notara is coming soon to the App Store">Coming soon</a>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+
+<!-- ── Hero ───────────────────────────────────────────────────────────── -->
+<!-- The copy on this page is the app's own, not new marketing text: the
+     headings are the five App Store panel titles from the app repo's
+     tools/make_appstore_screenshots.py, and the prose is Notara's About
+     screen, its paywall and its own labels. Keep it that way — if a line
+     here and the app disagree, the app is right. -->
+<section class="hero">
+  <div class="wrap hero-grid">
+    <div>
+      <div class="hero-lockup">
+        <img src="assets/img/icon.png" alt="Notara app icon" width="72" height="72">
+        <span class="wordmark">Notara</span>
+      </div>
+      <h1>Scan sheet music into MusicXML</h1>
+      <p class="hero-sub">
+        Notara turns photos and PDFs of printed sheet music into MusicXML,
+        ready to open in MuseScore, Sibelius, Dorico,
+        <a href="https://pianeer-app.github.io/">Pianeer</a> or any other
+        notation app. If the scan of your score contains errors, you can use
+        the editor in Notara to clean it up before exporting.
+      </p>
+      <div class="hero-cta">
+        <div class="cta-row">
+          <!-- APPSTORE_URL -->
+          <a class="appstore" href="#pricing" aria-label="Notara is coming soon to the App Store">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M17.05 12.54c-.02-2.3 1.88-3.4 1.96-3.46-1.07-1.56-2.73-1.78-3.32-1.8-1.41-.14-2.76.83-3.48.83-.72 0-1.83-.81-3-.79-1.54.02-2.96.9-3.75 2.28-1.6 2.78-.41 6.9 1.15 9.16.76 1.1 1.67 2.34 2.86 2.3 1.15-.05 1.58-.74 2.97-.74 1.39 0 1.78.74 3 .72 1.24-.02 2.02-1.12 2.78-2.23.87-1.28 1.23-2.52 1.25-2.58-.03-.01-2.4-.92-2.42-3.65zM14.9 5.6c.63-.77 1.06-1.83.94-2.9-.91.04-2.01.61-2.66 1.37-.59.68-1.1 1.76-.96 2.8 1.01.08 2.05-.51 2.68-1.27z"/></svg>
+            <span class="appstore-text">
+              <small>Coming soon to the</small>
+              <strong>App Store</strong>
+            </span>
+          </a>
+          <a class="btn btn-ghost" href="#screenshots">Screenshots</a>
+        </div>
+        <p class="cta-note">iPhone and iPad. Requires iOS&nbsp;18.</p>
+      </div>
+    </div>
+
+    <div class="hero-stage">
+      <div class="device device-ipad ipad">
+        <img src="assets/img/screens/ipad-review-hero.jpg" alt="Notara on iPad: a scanned page of Bach's Prelude in C major above the same music engraved as a score, marked 35 bars, none flagged" width="900" height="1200" fetchpriority="high">
+      </div>
+      <div class="device device-iphone iphone">
+        <img src="assets/img/screens/iphone-home-hero.jpg" alt="Notara's start screen on iPhone with Scan with camera, Scan photos, Scan PDF, New score and Open MusicXML" width="440" height="956" fetchpriority="high">
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ── Features ───────────────────────────────────────────────────────── -->
+<section id="features">
+  <div class="wrap">
+    <div class="section-head">
+      <h2>Features</h2>
+    </div>
+
+    <dl class="specs">
+      <div class="spec">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 8V5.5A2.5 2.5 0 0 1 5.5 3H8"/><path d="M16 3h2.5A2.5 2.5 0 0 1 21 5.5V8"/><path d="M21 16v2.5a2.5 2.5 0 0 1-2.5 2.5H16"/><path d="M8 21H5.5A2.5 2.5 0 0 1 3 18.5V16"/><path d="M7 12h10"/></svg>
+        <div><dt>Scan sheet music into MusicXML</dt><dd>Take a photo or open a PDF. Notara scans every note.</dd></div>
+      </div>
+      <div class="spec">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="7" width="13" height="14" rx="2"/><path d="M8 7V5a2 2 0 0 1 2-2h8a2 2 0 0 1 2 2v9a2 2 0 0 1-2 2h-2"/></svg>
+        <div><dt>Every page in one score</dt><dd>Add as many pages as the piece has, and scan them all at once.</dd></div>
+      </div>
+      <div class="spec">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 6.5h8M4 11h6M4 15.5h4"/><path d="m18.6 4.4 2 2-6.9 6.9-2.7.7.7-2.7z"/><path d="M14 20h7"/></svg>
+        <div><dt>Fix what the scan got wrong</dt><dd>Check every bar against the source, edit and hear it played.</dd></div>
+      </div>
+      <div class="spec">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 3h-6M21 3v6M21 3l-8.5 8.5"/><path d="M19 14.5V19a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V7a2 2 0 0 1 2-2h4.5"/></svg>
+        <div><dt>Export MusicXML or PDF</dt><dd>Open it in any notation app, or print it.</dd></div>
+      </div>
+      <div class="spec">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="6" y="2.5" width="12" height="19" rx="2.5"/><path d="M10.6 5.6h2.8"/><path d="M12 9.6l3 1.1v2.4c0 1.7-1.3 3.1-3 3.6-1.7-.5-3-1.9-3-3.6v-2.4z"/></svg>
+        <div><dt>Stays on your device</dt><dd>All processing runs on your device. Nothing is uploaded.</dd></div>
+      </div>
+      <div class="spec">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21a9 9 0 1 0-9-9"/><path d="m3 12-2 2.5M3 12l2.5 2"/><path d="m8.5 12.2 2.4 2.3 4.6-5"/></svg>
+        <div><dt>Pay once</dt><dd>A one-time purchase, no subscription. Works on all your devices and can be shared with your family through Family Sharing.</dd></div>
+      </div>
+    </dl>
+  </div>
+</section>
+
+<!-- ── Screenshots ────────────────────────────────────────────────────── -->
+<section id="screenshots" class="section-tight">
+  <div class="wrap">
+    <div class="section-head">
+      <h2>Screenshots</h2>
+    </div>
+  </div>
+
+  <!-- Outside .wrap on purpose: the strip runs edge to edge and recreates the
+       gutter with its own inline padding. It scrolls sideways, so extra shots
+       here cost the reader no extra scrolling down the page. -->
+  <!-- The strips are siblings of the radios above, so a checked radio can hide
+       the other strip. This tab switch needs no JavaScript. -->
+  <input class="seg-input" type="radio" name="device" id="seg-iphone">
+  <input class="seg-input" type="radio" name="device" id="seg-ipad" checked>
+
+  <div class="wrap">
+    <div class="seg">
+      <label for="seg-iphone">iPhone</label>
+      <label for="seg-ipad">iPad</label>
+    </div>
+  </div>
+
+  <!-- The captions are the app's own labels, not descriptions of them. -->
+  <div class="gallery gallery-iphone" tabindex="0" role="region" aria-label="Notara on iPhone, scroll horizontally">
+    <figure class="shot">
+      <div class="device device-iphone"><img src="assets/img/screens/iphone-library.jpg" alt="The start screen on iPhone, Scan with camera, Scan photos and Scan PDF above four scanned scores, each with its bar count and pages" width="1050" height="2281" loading="lazy"></div>
+      <figcaption>Scan, or open MusicXML</figcaption>
+    </figure>
+    <figure class="shot">
+      <div class="device device-iphone"><img src="assets/img/screens/iphone-prepare.jpg" alt="Two photographed pages lined up under the title Prepare, each with buttons to rescan, replace or remove it, above a Scan 2 pages button" width="1050" height="2281" loading="lazy"></div>
+      <figcaption>Prepare</figcaption>
+    </figure>
+    <figure class="shot">
+      <div class="device device-iphone"><img src="assets/img/screens/iphone-scanning.jpg" alt="Scanning page 1 of 2, with a progress bar and a note that Notara scans on this device" width="1050" height="2281" loading="lazy"></div>
+      <figcaption>Scanning page 1 of 2</figcaption>
+    </figure>
+    <figure class="shot">
+      <div class="device device-iphone"><img src="assets/img/screens/iphone-score.jpg" alt="A scanned Bach Prelude in C major engraved as a score, marked 35 bars, none flagged, with MusicXML, PDF and Edit buttons" width="1050" height="2281" loading="lazy"></div>
+      <figcaption>35 bars, none flagged</figcaption>
+    </figure>
+    <figure class="shot">
+      <div class="device device-iphone"><img src="assets/img/screens/iphone-editor.jpg" alt="The editor with a bar selected, named above the staves as bar, beat and note value, and the note palette along the bottom" width="1050" height="2281" loading="lazy"></div>
+      <figcaption>Tap a note or a bar to play from it</figcaption>
+    </figure>
+    <figure class="shot">
+      <div class="device device-iphone"><img src="assets/img/screens/iphone-lines.jpg" alt="Each line of the photographed page above the same bars engraved, grouped as Bars 4 to 6, Bars 7 to 9 and so on, each with a circle to mark it done" width="1050" height="2281" loading="lazy"></div>
+      <figcaption>Page lines above the score</figcaption>
+    </figure>
+    <figure class="shot">
+      <div class="device device-iphone"><img src="assets/img/screens/iphone-tempo.jpg" alt="A tempo control set to 96, noting that quarter notes a minute is what playback follows and the MusicXML export includes" width="1050" height="2281" loading="lazy"></div>
+      <figcaption>Tempo</figcaption>
+    </figure>
+  </div>
+
+  <div class="gallery gallery-ipad" tabindex="0" role="region" aria-label="Notara on iPad, scroll horizontally">
+    <figure class="shot">
+      <div class="device device-ipad"><img src="assets/img/screens/ipad-library.jpg" alt="The start screen on iPad, the scan buttons above four scanned scores with their bar counts" width="1500" height="2000" loading="lazy"></div>
+      <figcaption>Scan, or open MusicXML</figcaption>
+    </figure>
+    <figure class="shot">
+      <div class="device device-ipad"><img src="assets/img/screens/ipad-review.jpg" alt="A scanned page of Bach's Prelude in C major on iPad with the same music engraved below it" width="1500" height="2000" loading="lazy"></div>
+      <figcaption>Page 1 of 2</figcaption>
+    </figure>
+    <figure class="shot">
+      <div class="device device-ipad"><img src="assets/img/screens/ipad-editor.jpg" alt="The editor on iPad with a bar selected and the note palette along the bottom" width="1500" height="2000" loading="lazy"></div>
+      <figcaption>Tap a note or a bar to play from it</figcaption>
+    </figure>
+    <figure class="shot">
+      <div class="device device-ipad"><img src="assets/img/screens/ipad-lines.jpg" alt="Each photographed line of music on iPad above the same bars engraved" width="1500" height="2000" loading="lazy"></div>
+      <figcaption>Page lines above the score</figcaption>
+    </figure>
+    <figure class="shot">
+      <div class="device device-ipad"><img src="assets/img/screens/ipad-score.jpg" alt="A scanned score on iPad engraved from the page, with MusicXML, PDF and Edit buttons above it" width="1500" height="2000" loading="lazy"></div>
+      <figcaption>35 bars, none flagged</figcaption>
+    </figure>
+    <figure class="shot">
+      <div class="device device-ipad"><img src="assets/img/screens/ipad-prepare.jpg" alt="Photographed pages lined up on iPad under Prepare, with a tile to add pages with the camera, from photos or from a PDF" width="1500" height="2000" loading="lazy"></div>
+      <figcaption>Prepare</figcaption>
+    </figure>
+    <figure class="shot">
+      <div class="device device-ipad"><img src="assets/img/screens/ipad-scanning.jpg" alt="Scanning page 1 of 2 on iPad, with both page thumbnails shown" width="1500" height="2000" loading="lazy"></div>
+      <figcaption>Scanning page 1 of 2</figcaption>
+    </figure>
+  </div>
+</section>
+
+<!-- ── Price ──────────────────────────────────────────────────────────── -->
+<section id="pricing">
+  <div class="wrap">
+    <div class="section-head">
+      <h2>Pay once. No subscription.</h2>
+      <p class="lede">
+        Single-page scans are free, including export to MusicXML or PDF.
+        Notara Pro lets you scan multiple photos and PDF pages into a single
+        score.</p>
+    </div>
+
+    <div class="pro">
+      <div class="pro-head">
+        <div>
+          <h3>Notara Pro</h3>
+          <p>Scan pieces of any length, and whole PDFs, into one score.</p>
+        </div>
+        <p class="pro-price">$9.99<span>once</span></p>
+      </div>
+      <ul class="pro-list">
+        <li>Turn multiple photos, or an entire PDF, into one MusicXML file</li>
+        <li>A one-time purchase, no subscription</li>
+        <li>Works on all your devices</li>
+        <li>Can be shared with your family through Family Sharing</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer>
+  <div class="wrap footer-inner">
+    <a class="footer-brand" href="./">
+      <img src="assets/img/icon.png" alt="" width="26" height="26">
+      <span class="wordmark">Notara</span>
+    </a>
+    <nav class="footer-links" aria-label="Footer">
+      <a href="#features">Features</a>
+      <a href="#screenshots">Screenshots</a>
+      <a href="#pricing">Price</a>
+      <a href="support.html">Support</a>
+      <a href="privacy.html">Privacy</a>
+      <a href="mailto:axel.blackert@gmail.com">Contact</a>
+    </nav>
+    <p class="footer-privacy">
+      Everything runs on your device. Your photos and scores never leave it: nothing is uploaded, collected or shared. <a href="privacy.html">Read the privacy policy</a>.
+    </p>
+    <p class="footer-legal">
+      © <span id="year">2026</span> Axel Blackert. Notara is an independent app and is not
+      affiliated with Apple Inc. Apple, the Apple logo, iPhone and iPad are
+      trademarks of Apple Inc. The music shown in the screenshots is in the public domain.
+    </p>
+  </div>
+</footer>
+
+<script>
+  document.getElementById('year').textContent = new Date().getFullYear();
+</script>
+
+</body>
+</html>

@@ -1,0 +1,329 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Support — Notara</title>
+<meta name="description" content="Help with Notara: scanning a page or a PDF, checking and fixing a scan, exporting MusicXML or PDF, and Notara Pro.">
+<!-- Light only for now; the dark counterpart was content="#0a0e18"
+     media="(prefers-color-scheme: dark)". See DARK-THEME in style.css. -->
+<meta name="theme-color" content="#eef1f5">
+<link rel="canonical" href="https://notara-app.github.io/support.html">
+<link rel="icon" href="assets/img/favicon.png" type="image/png">
+<link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png">
+<link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="nav">
+  <div class="wrap nav-inner">
+    <a class="nav-brand" href="./">
+      <img src="assets/img/icon.png" alt="" width="28" height="28">
+      <span class="wordmark">Notara</span>
+    </a>
+    <nav class="nav-links" aria-label="Primary">
+      <a href="./#features">Features</a>
+      <a href="./#screenshots">Screenshots</a>
+      <a href="./#pricing">Price</a>
+      <a href="privacy.html">Privacy</a>
+    </nav>
+    <div class="nav-cta">
+      <a class="btn btn-primary btn-sm" href="mailto:axel.blackert@gmail.com?subject=Notara%20support">Contact</a>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+
+<!-- The answers here are the app's own words: its About screen, its paywall,
+     and the labels and footnotes it shows while you use it. Quote the app
+     rather than paraphrasing it — if a line here and the app disagree, the
+     app is right. -->
+<section class="page-hero">
+  <div class="wrap">
+    <p class="eyebrow">Support</p>
+    <h1>Help with Notara</h1>
+  </div>
+</section>
+
+<!-- ── Scanning ───────────────────────────────────────────────────────── -->
+<section style="padding-top:clamp(28px,4vw,44px)">
+  <div class="wrap">
+    <div class="section-head">
+      <h2 style="font-size:clamp(26px,3vw,34px)">Scanning</h2>
+    </div>
+
+    <div class="faq">
+
+      <details class="qa" open>
+        <summary>What does Notara do?</summary>
+        <div class="qa-body">
+          <p>Notara turns photos and PDFs of printed sheet music into MusicXML,
+          ready to open in MuseScore, Sibelius, Dorico,
+          <a href="https://pianeer-app.github.io/">Pianeer</a> or any other
+          notation app. If the scan of your score contains errors, you can use
+          the editor in Notara to clean it up before exporting.</p>
+        </div>
+      </details>
+
+      <details class="qa">
+        <summary>How do I start a scan?</summary>
+        <div class="qa-body">
+          <p>Take a photo or open a PDF. On the start screen that is
+          <strong>Scan with camera</strong>, <strong>Scan photos</strong> or
+          <strong>Scan PDF</strong>.</p>
+          <p>The pages you picked are shown before anything is read, so you can
+          add, rescan, replace or remove one first. Add as many pages as the
+          piece has, and scan them all at once.</p>
+        </div>
+      </details>
+
+      <details class="qa">
+        <summary>Does scanning need a connection?</summary>
+        <div class="qa-body">
+          <p>No. Notara scans on this device. You can go back to your scores
+          while it scans; the list shows the progress.</p>
+          <p>All processing runs on your device. Nothing is uploaded.</p>
+        </div>
+      </details>
+
+      <details class="qa">
+        <summary>A page came out badly. Do I start over?</summary>
+        <div class="qa-body">
+          <p>No. <strong>Rescan pages</strong> in the editor&rsquo;s menu opens
+          the pages again, and each one has its own <strong>Rescan</strong>
+          button, so you can redo a single page without touching the rest.</p>
+          <p>Removing a page takes it out of this scan. The photo or PDF it came
+          from is not changed.</p>
+        </div>
+      </details>
+
+    </div>
+  </div>
+</section>
+
+<!-- ── Checking and fixing ────────────────────────────────────────────── -->
+<section class="band">
+  <div class="wrap">
+    <div class="section-head">
+      <h2 style="font-size:clamp(26px,3vw,34px)">Checking and fixing a scan</h2>
+    </div>
+
+    <div class="faq">
+
+      <details class="qa">
+        <summary>What does &ldquo;1 bar to check&rdquo; mean?</summary>
+        <div class="qa-body">
+          <p>Notara flags the bars it is least sure of, so you know where to
+          look. There are two warnings, and the editor shows them on the bar
+          itself:</p>
+          <ul>
+            <li><strong>Bar N is too long for its meter</strong> — the music in
+            it runs past the time signature, which is the commonest sign of a
+            misread bar.</li>
+            <li><strong>Check bar N against the page</strong> — the scanner saw
+            a bar line inside it that it did not read.</li>
+          </ul>
+          <p>&ldquo;35 bars, none flagged&rdquo; means neither warning came up.</p>
+        </div>
+      </details>
+
+      <details class="qa">
+        <summary>How do I check it against the page?</summary>
+        <div class="qa-body">
+          <p>Check every bar against the source, edit and hear it played.</p>
+          <p>Two views do the checking, both from the editor&rsquo;s toolbar.
+          One puts the page photo beside the score. The other is <strong>Page
+          lines above the score</strong>: each line of music on the page, with
+          the same bars engraved under it, and <strong>Mark done</strong> moves
+          you to the next line.</p>
+        </div>
+      </details>
+
+      <details class="qa">
+        <summary>How do I fix a note?</summary>
+        <div class="qa-body">
+          <p>Tap it, then use the palette along the bottom for its value, dot,
+          rest or accidental. Drag the note up or down to change its pitch.</p>
+          <p>With a MIDI keyboard connected the hint becomes <em>tap a note or a
+          beat, then play a key</em>, which is quicker than aiming at a ledger
+          line.</p>
+        </div>
+      </details>
+
+      <details class="qa">
+        <summary>Can I hear what it read?</summary>
+        <div class="qa-body">
+          <p>Yes: tap a note or a bar to play from it.</p>
+          <p>The tempo is in quarter notes a minute. Playback follows it, and
+          the MusicXML export includes it. A score with no tempo of its own
+          plays at ♩&nbsp;=&nbsp;120 until you set one.</p>
+        </div>
+      </details>
+
+      <details class="qa">
+        <summary>Can I write a score without scanning anything?</summary>
+        <div class="qa-body">
+          <p>Yes. <strong>New score</strong> and <strong>Open MusicXML</strong>
+          are on the start screen, and both open the same editor. Neither is a
+          scan, so neither is limited by length.</p>
+        </div>
+      </details>
+
+    </div>
+  </div>
+</section>
+
+<!-- ── Exporting ──────────────────────────────────────────────────────── -->
+<section>
+  <div class="wrap">
+    <div class="section-head">
+      <h2 style="font-size:clamp(26px,3vw,34px)">Export MusicXML or PDF</h2>
+    </div>
+
+    <div class="faq">
+
+      <details class="qa">
+        <summary>What do the two exports give me?</summary>
+        <div class="qa-body">
+          <p>Open it in any notation app, or print it. <strong>MusicXML</strong>
+          is the score as a file that MuseScore, Sibelius, Dorico, Pianeer and
+          others read; <strong>PDF</strong> is the corrected score engraved as
+          pages.</p>
+        </div>
+      </details>
+
+      <details class="qa">
+        <summary>Where do my scores live?</summary>
+        <div class="qa-body">
+          <p>On your device. Your photos and scores never leave it: nothing is
+          uploaded, collected or shared. See the
+          <a href="privacy.html">privacy policy</a> for the details.</p>
+          <p>Deleting a score removes it, its page photos and every correction
+          made to it from this device, so export anything you want to keep.</p>
+        </div>
+      </details>
+
+    </div>
+  </div>
+</section>
+
+<!-- ── Purchases ──────────────────────────────────────────────────────── -->
+<section class="band">
+  <div class="wrap">
+    <div class="section-head">
+      <h2 style="font-size:clamp(26px,3vw,34px)">Notara Pro</h2>
+    </div>
+
+    <div class="faq">
+
+      <details class="qa">
+        <summary>What is free, and what does Pro add?</summary>
+        <div class="qa-body">
+          <p>Single-page scans are free, including export to MusicXML or PDF.
+          Notara Pro lets you scan multiple photos and PDF pages into a single
+          score.</p>
+          <p>It is a one-time purchase, no subscription. It works on all your
+          devices and can be shared with your family through Family Sharing.</p>
+        </div>
+      </details>
+
+      <details class="qa">
+        <summary>I have more pages than I can scan.</summary>
+        <div class="qa-body">
+          <p>The page review offers both: <strong>Scan page 1</strong> keeps
+          going without buying anything, and <strong>Unlock all pages</strong>
+          opens Notara Pro. Dragging a page to the front makes it the one that
+          is scanned.</p>
+        </div>
+      </details>
+
+      <details class="qa">
+        <summary>I bought Pro but a new device shows it locked.</summary>
+        <div class="qa-body">
+          <p>Open <strong>About</strong> and tap <strong>Restore
+          Purchase</strong>. Make sure the device is signed in to the same Apple
+          Account you bought with.</p>
+          <p>If the purchase needs someone&rsquo;s approval, Notara Pro unlocks
+          automatically once the purchase is approved.</p>
+        </div>
+      </details>
+
+      <details class="qa">
+        <summary>How do I get a refund?</summary>
+        <div class="qa-body">
+          <p>Refunds for App Store purchases are handled by Apple. Go
+          to <a href="https://reportaproblem.apple.com">reportaproblem.apple.com</a>,
+          sign in, and choose the purchase.</p>
+        </div>
+      </details>
+
+    </div>
+  </div>
+</section>
+
+<!-- ── Credits ────────────────────────────────────────────────────────── -->
+<section class="section-tight">
+  <div class="wrap">
+    <div class="section-head">
+      <h2 style="font-size:clamp(26px,3vw,34px)">Recognition &amp; credits</h2>
+    </div>
+    <div class="prose">
+      <p>Notara&rsquo;s recognition model was trained in&#8209;house, using only
+      scores that are in the public domain or released under CC0:
+      <a href="https://openscore.cc">OpenScore</a>&rsquo;s Lieder and String
+      Quartets collections, and the public-domain and CC0 part of
+      <a href="https://github.com/pnlong/PDMX">PDMX</a> (Long et al., CC BY 4.0).</p>
+      <p>Bravura music font — Steinberg, SIL Open Font License 1.1.<br>
+      MIDIKit — Steffan Andrews, MIT License.<br>
+      Upright Piano KW — FreePats, CC0 1.0.</p>
+      <p>The full licence texts are in the app, under About.</p>
+    </div>
+  </div>
+</section>
+
+<section class="final">
+  <div class="wrap">
+    <div class="section-head center" style="margin-bottom:26px">
+      <h2 style="font-size:clamp(26px,3.4vw,38px)">Feedback is welcome</h2>
+      <p class="lede">I hope Notara makes it easy to get your sheet music into a
+      score you can play and edit. I plan to keep improving it, so any feedback
+      and suggestions are welcome.</p>
+    </div>
+    <div class="cta-row">
+      <a class="btn btn-primary" href="mailto:axel.blackert@gmail.com?subject=Notara%20support">axel.blackert@gmail.com</a>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer>
+  <div class="wrap footer-inner">
+    <a class="footer-brand" href="./">
+      <img src="assets/img/icon.png" alt="" width="26" height="26">
+      <span class="wordmark">Notara</span>
+    </a>
+    <nav class="footer-links" aria-label="Footer">
+      <a href="./#features">Features</a>
+      <a href="./#pricing">Price</a>
+      <a href="support.html">Support</a>
+      <a href="privacy.html">Privacy</a>
+      <a href="mailto:axel.blackert@gmail.com">Contact</a>
+    </nav>
+    <p class="footer-legal">
+      © <span id="year">2026</span> Axel Blackert. Notara is an independent app and is not
+      affiliated with Apple Inc. Apple, the Apple logo, iPhone and iPad are
+      trademarks of Apple Inc. The music shown in the screenshots is in the public domain.
+    </p>
+  </div>
+</footer>
+
+<script>
+  document.getElementById('year').textContent = new Date().getFullYear();
+</script>
+
+</body>
+</html>
