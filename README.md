@@ -155,6 +155,11 @@ The three App Store URLs are then:
 
 `manual-shots/` holds the original captures, copied from the app repo's
 `notara/appstore/screenshots-raw/`, which `make -C notara shots` writes.
+The one exception is `ipad-13/01-camera.png`, the document camera, which the
+simulator cannot show: a photo taken on an iPad, copied from the app repo's
+`notara/appstore/photos/ipad-13/camera.png`. It is an 11-inch iPad's screen,
+so it is narrower than the other iPad shots; the gallery keeps each image's
+own shape. There is no iPhone counterpart, so the iPhone strip has one fewer.
 `assets/img/screens/` holds resized, compressed copies for the web — nothing on
 the site points at the originals. To regenerate one after a new capture:
 
